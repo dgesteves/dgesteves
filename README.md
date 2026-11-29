@@ -8,7 +8,7 @@
   <a href="https://diogo-studio.com"><img src="assets/btn-site.svg" height="40" alt="diogo-studio.com (early alpha)"></a>
 </p>
 
-I'm a full-stack engineer in Lisbon with 10+ years of experience, mostly with TypeScript, React and Node.js. Since 2023 I've worked on AI products: first hire after the founders at eino.ai, then VP of Engineering at Moment. Today I'm a Lead Engineer at [Fueled](https://fueled.com). In my own time I build open-source tools for teams that use coding agents.
+I'm a full-stack engineer in Lisbon with 10+ years of experience, mostly with TypeScript, React and Node.js. Since 2023 I've worked on AI products: first hire after the founders at eino.ai. Today I'm a Lead Engineer at [Fueled](https://fueled.com). In my own time I build open-source tools for teams that use coding agents.
 
 ### Open source
 
