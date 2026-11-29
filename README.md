@@ -37,7 +37,7 @@ Websites, each with docs and a live demo: [onsystem](https://onsystem.vercel.app
 
 ### Experience
 
-<img src="assets/experience.svg" width="100%" alt="Experience: Fueled, Lead Engineer, Web Applications, 2025 to now. eino.ai, Founding Engineer, 2023 to 2025. Sky (Peacock), Senior Software Engineer, 2020 to 2023. Diligent, Lead Frontend Engineer, 2019 to 2020. BMW Group, Lead Frontend Engineer, 2018 to 2019. Deloitte, Software Engineer, 2016 to 2018.">
+<img src="assets/experience.svg" width="100%" alt="Experience: Fueled, Lead Engineer, Web Applications, June 2025 to now. eino.ai, Founding Engineer, February 2023 to June 2025. Sky (Peacock), Senior Software Engineer, October 2020 to February 2023. Diligent, Lead Frontend Engineer, August 2019 to October 2020. BMW Group, Lead Frontend Engineer, September 2018 to August 2019. Deloitte, Software Engineer, January 2016 to September 2018.">
 
 More detail on [LinkedIn](https://www.linkedin.com/in/diogo-esteves/).
 
